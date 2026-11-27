@@ -11,7 +11,7 @@ export const siteConfig = {
   github: "https://github.com/swethasweth19",
   linkedin: "https://linkedin.com/in/v-swetha-5b9996329",
   profileImage: "/assets/profile.jpg",
-  resumeUrl: "#contact",
+  resumeUrl: "/V_Swetha_Resume.pdf",
   statusText: "Open to Software & AI/ML Roles",
 };
 
