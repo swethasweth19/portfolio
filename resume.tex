@@ -1,0 +1,194 @@
+%-------------------------
+% Resume in LaTeX - Jake's Resume Format (Optimized for ATS - Single Page)
+% Candidate: V SWETHA
+% Target: Software Development Engineer / AI-ML Engineer
+%------------------------
+
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Balanced margins for full single-page coverage
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.0in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.1in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting - clean professional spacing
+\titleformat{\section}{
+  \vspace{-2pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-2pt}]
+
+% Ensure that generated pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+% Global list spacing
+\setlist{noitemsep, topsep=2pt, parsep=0pt, partopsep=0pt}
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-1pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.98\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-4pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.98\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-4pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \vspace{-1pt}\item
+    \begin{tabular*}{0.98\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-4pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-2pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}, itemsep=3pt, topsep=1pt, parsep=0pt]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}\vspace{-2pt}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.15in, itemsep=2pt, topsep=1pt, parsep=0pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-3pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Large \scshape V Swetha} \\ \vspace{3pt}
+    \small +91 91828 99591 $|$ \href{mailto:swethasweth1923@gmail.com}{\underline{swethasweth1923@gmail.com}} $|$ 
+    \href{https://linkedin.com/in/v-swetha-5b9996329}{\underline{linkedin.com/in/v-swetha-5b9996329}} $|$
+    \href{https://github.com/swethasweth19}{\underline{github.com/swethasweth19}} $|$
+    \href{https://portfolio-xi-blush-95.vercel.app}{\underline{portfolio-xi-blush-95.vercel.app}}
+    \vspace{-2pt}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Nagarjuna College of Engineering and Technology}{Bengaluru, India}
+      {Bachelor of Technology in Computer Science (AI \& ML) $|$ \textbf{CGPA: 8.93 / 10}}{2023 -- 2027}
+    \resumeSubheading
+      {Narayana Junior College}{Hindupur, India}
+      {Intermediate (MPC) $|$ \textbf{Percentage: 90\%}}{2021 -- 2023}
+  \resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Infosys Springboard Internship 7.0 (Batch 3)}{Bengaluru, India}
+      {Software Engineering \& Machine Learning Intern}{Aug. 2026 -- Present}
+      \resumeItemListStart
+        \resumeItem{Engineered scalable software architectures and production ML workflows across 3 enterprise modules, achieving a \textbf{100\% benchmark completion rate} while optimizing backend data throughput.}
+        \resumeItem{Implemented optimized data structures and algorithmic pipelines for real-world enterprise problem statements, improving processing efficiency across enterprise test suites.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+      % 1st Project: SmartMirror-Vox
+      \resumeProjectHeading
+          {\textbf{SmartMirror-Vox (IoT Voice-Enabled Smart Mirror)} $|$ \emph{Python, Raspberry Pi, SpeechRecognition, APIs}}{Jan. 2026 -- Present}
+          \resumeItemListStart
+            \resumeItem{Designed a hands-free IoT smart mirror running on Raspberry Pi, integrating customized wake-word detection (\emph{Hey Jarvis/Lisa}) with \textbf{under 2-second voice command latency}.}
+            \resumeItem{Programmed 4 asynchronous widgets for real-time weather, news feeds, and telemetry; streamlined backend Python API polling scripts, boosting automated data-fetching efficiency by \textbf{30\%}.}
+          \resumeItemListEnd
+
+      % 2nd Project: Trash to Tech
+      \resumeProjectHeading
+          {\textbf{Trash to Tech (Smart Waste Classification System)} $|$ \emph{Python, MobileNetV2, OpenCV, 4R Model}}{Jan. 2026 -- Mar. 2026}
+          \resumeItemListStart
+            \resumeItem{Architected a deep learning waste classification model using transfer learning on \textbf{MobileNetV2}, achieving over \textbf{85\% categorization accuracy} across recyclables, biodegradable, and hazardous materials.}
+            \resumeItem{Implemented an automated 4R (Reduce, Reuse, Recycle, Recover) sustainability mapping algorithm and demonstrated live classification before \textbf{500+ attendees} at Tech Vision 2026.}
+            \resumeItem{\textbf{Awarded 2nd Prize} out of 50+ competing collegiate engineering teams at the National Level Project Expo.}
+          \resumeItemListEnd
+          
+      % 3rd Project: MedAssist AI
+      \resumeProjectHeading
+          {\textbf{MedAssist AI (Clinical Diagnostic \& Risk Assessment Platform)} $|$ \emph{Python, FastAPI, scikit-learn, SQLite}}{Oct. 2025 -- Dec. 2025}
+          \resumeItemListStart
+            \resumeItem{Engineered an asynchronous clinical decision-support REST API with \textbf{FastAPI} that predicts disease conditions and computes clinical risk scores (Low to Critical) with \textbf{sub-second inference latency}.}
+            \resumeItem{Constructed multi-dimensional symptom vectorization pipelines using \textbf{scikit-learn}, designing normalized SQLite schemas and JWT session authentication for secure clinical decision support.}
+          \resumeItemListEnd
+
+      % 4th Project: NLP Text Processing Pipeline
+      \resumeProjectHeading
+          {\textbf{NLP Text Processing \& Lemmatization Pipeline} $|$ \emph{Python, NLTK, CoLA Dataset, Git}}{Aug. 2025 -- Sep. 2025}
+          \resumeItemListStart
+            \resumeItem{Developed an end-to-end NLP preprocessing pipeline parsing over \textbf{1,000+ complex linguistic sentences} from the Corpus of Linguistic Acceptability (CoLA).}
+            \resumeItem{Applied regex tokenization, custom stop-word removal, and WordNet lemmatization, \textbf{compressing raw feature space by 40\%} while preserving grammatical context for downstream classification.}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}, itemsep=2.5pt, topsep=2pt]
+    \small{\item{
+     \textbf{Languages}{: Python, Java, C, C++} \\
+     \textbf{AI/ML \& Data Science}{: Machine Learning, Deep Learning, NLP, Generative AI, MobileNetV2, scikit-learn, NLTK, Pandas, NumPy, Power BI} \\
+     \textbf{Frameworks \& Web}{: FastAPI, Flask, Streamlit, RESTful APIs, HTML5, CSS3} \\
+     \textbf{Databases \& Cloud}{: MongoDB (Globally Verified Certified Associate), MySQL, ServiceNow (CSA), SQLite} \\
+     \textbf{Developer Tools \& Platforms}{: Git, GitHub, Docker, Raspberry Pi (IoT), Linux CLI, Integration Testing}
+    }}
+ \end{itemize}
+ \vspace{-2pt}
+
+%-----------CERTIFICATIONS & ACHIEVEMENTS-----------
+\section{Certifications \& Key Achievements}
+ \begin{itemize}[leftmargin=0.15in, itemsep=2pt, topsep=2pt]
+    \small{
+     \item \textbf{MongoDB Certified Associate Developer} -- Globally verified proctored credential in NoSQL schema design \& aggregation pipelines
+     \item \textbf{Oracle Certified Generative AI Professional} -- Global credential in LLMs, RAG architectures, and semantic vector search
+     \item \textbf{2nd Prize Winner, National Level Project Expo} -- Awarded 2nd out of 50+ teams at Tech Vision 2026 (CMRIT, Bengaluru)
+     \item \textbf{Ikya Technical Quiz Lead} -- Head coordinator managing algorithmic and technical rounds for 100+ inter-college participants
+     \item \textbf{NPTEL Elite Certification} -- The Joy of Computing Using Python (IIT Madras)
+     \item \textbf{Welcome to ServiceNow} -- Micro-certification in platform administration and service workflows
+     \item \textbf{Inter-Department Cricket Winners} -- Champions of the Annual Inter-Department Athletics Tournament
+    }
+ \end{itemize}
+
+%-------------------------------------------
+\end{document}
